@@ -12,4 +12,4 @@ The following process resembles BGP GR as implemented in FRR.
 2. Kill the `ospfd` daemon (literally `pkill ospfd`, no CLI/NB interaction)
 3. Start the `ospfd` daemon again
 
-Since OSPF GR stores state in non-volatile memory it is important that this state is shared in HA scenarios. Also there is a dependency to failure detection technologies like the BFD protocol which needs to be considered. To date FRR has no administrative entity on top of the daemons to manage those problems (in opposite to the large vendors which sell HA solutions).
+Since OSPF GR stores state in non-volatile memory it is important that this state is shared in HA scenarios. Also there is a dependency to failure detection technologies like the BFD protocol which needs to be considered. To date FRR has no administrative entity on top of the daemons to manage those problems (in opposite to the large vendors which sell complete HA solutions).
