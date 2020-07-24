@@ -46,4 +46,6 @@ Those compromises allow us to easily come up with tests and to integrate those i
 - [ ] Don't modify or flush received self-originated LSAs
 - [ ] Don't install any routes into the RIB
 - [ ] Recover designated router election
-- 
+- [ ] Recover OSPF adjacencies from neighbor LSAs (and exit GR)
+- [ ] Consistency check for received LSAs (and optionally leave GR)
+- [ ] Various GR exit actions (flush 'grace' LSAs, originate certain LSAs etc, see 2.3 in RFC 3623)
