@@ -13,3 +13,13 @@ The following process resembles BGP GR as implemented in FRR.
 3. Start the `ospfd` daemon again
 
 Since OSPF GR stores state in non-volatile memory it is important that this state is shared in HA scenarios. Also there is a dependency to failure detection technologies like the BFD protocol which needs to be considered. To date FRR has no administrative entity on top of the daemons to manage those problems (in opposite to the large vendors which sell complete HA solutions).
+
+### Proposed compromises for a first implementation
+
+For the sake of having a somewhat testable and working solution in place for FRR the following compromises are dealt with:
+
+* Use a CLI command on the router level to trigger GR
+* Use `zebra` for temporarily storing the 'grace interval' timer information
+* Don't care about HA and failure detection
+
+Those compromises allow us to easily come up with tests and to integrate those into the CI such that the OSPF GR logic can be sufficiently tested without caring too much about operational issues. 
