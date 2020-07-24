@@ -2,6 +2,7 @@ Graceful Restart (GR) for OSPF provides a way for operators to restart the OSPF 
 
 ### Comparison the BGP GR
 
-Note that OSPF GR is somewhat different from BGP GR when it comes to announcing the actual restart. BGP GR is announced with capability negotiation and then the neighbors just assume a GR when the TCP session to the restarting node terminates. There is no explicit exchange of information about the restart. Further OSPF has a need for non-volatile local storage to keep the GR 'grace interval' timer information. In comparison BGP GR is stateless.
+Note that OSPF GR is somewhat different from BGP GR when it comes to announcing the actual restart. BGP GR is announced with capability negotiation and then the neighbors just assume a GR when the TCP session to the restarting node terminates. There is no explicit exchange of information about the restart. Further OSPF has a need for non-volatile local storage to keep the GR 'grace interval' timer information which is then fetched again after restart. In comparison BGP GR is stateless.
 
 ### Proposed mode of operation for FRR
+
