@@ -26,9 +26,9 @@ For the sake of having a somewhat testable and working solution in place for FRR
 
 Those compromises allow us to easily come up with tests and to integrate those into the CI such that the OSPF GR logic can be sufficiently tested without caring too much about operational issues. Later on there is little overhead in removing those compromises for a potentially more mature solution.
 
-## Implementation outline
+## Implementation Items
 
-### Pre-restart phase
+### Pre-restart (restarting node)
 
 - [x] Provide means for configuring OSPF GR on router level (enable GR, trigger GR)
 - [x] Couple the CLI infrastructure to the opaque LSA 'framework'
@@ -37,3 +37,7 @@ Those compromises allow us to easily come up with tests and to integrate those i
 - [x] Flood 'grace' LSAs to OSPF neighbors
 - [ ] Provide means for parsing 'grace' LSAs (for the neighbors)
 - [ ] Store 'grace interval' timer information in `zebra` using `zebra`'s GR capabilities
+
+### Post-restart (restarting node)
+
+- [ ] Don't originate LSAs of type 1-5,7, don't modify or flush received self-originated LSAs
