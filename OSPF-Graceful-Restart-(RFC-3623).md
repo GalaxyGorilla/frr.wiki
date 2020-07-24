@@ -22,4 +22,4 @@ For the sake of having a somewhat testable and working solution in place for FRR
 * Use `zebra` for temporarily storing the 'grace interval' timer information
 * Don't care about HA and failure detection
 
-Those compromises allow us to easily come up with tests and to integrate those into the CI such that the OSPF GR logic can be sufficiently tested without caring too much about operational issues. 
+Those compromises allow us to easily come up with tests and to integrate those into the CI such that the OSPF GR logic can be sufficiently tested without caring too much about operational issues. Later on there is little overhead in removing those compromises for a potentially more mature solution.
