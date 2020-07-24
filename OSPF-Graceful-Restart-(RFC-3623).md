@@ -29,6 +29,7 @@ Those compromises allow us to easily come up with tests and to integrate those i
 ### Pre-restart phase
 
 - [x] Provide means for configuring OSPF GR on router level (enable GR, trigger GR)
+- [x] Couple the CLI infrastructure to the opaque LSA 'framework'
 - [x] Stale the RIB using zclient/zapi infrastructure
 - [x] Provide means for creating interface dependent 'grace' LSAs
 - [x] Flood 'grace' LSAs to OSPF neighbors
