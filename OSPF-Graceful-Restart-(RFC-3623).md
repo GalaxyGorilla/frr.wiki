@@ -26,7 +26,7 @@ For the sake of having a somewhat testable and working solution in place for FRR
 
 Those compromises allow us to easily come up with tests and to integrate those into the CI such that the OSPF GR logic can be sufficiently tested without caring too much about operational issues. Later on there is little overhead in removing those compromises for a potentially more mature solution.
 
-## Implementation Items
+## Implementation items
 
 ### Pre-restart (restarting node)
 
@@ -40,4 +40,9 @@ Those compromises allow us to easily come up with tests and to integrate those i
 
 ### Post-restart (restarting node)
 
-- [ ] Don't originate LSAs of type 1-5,7, don't modify or flush received self-originated LSAs
+- [ ] Provide means to restore the 'grace interval' timer information from `zebra`
+- [ ] Don't originate LSAs of type 1-5,7
+- [ ] Don't modify or flush received self-originated LSAs
+- [ ] Don't install any routes into the RIB
+- [ ] Recover designated router election
+- 
