@@ -35,4 +35,5 @@ Those compromises allow us to easily come up with tests and to integrate those i
 - [x] Stale the RIB using zclient/zapi infrastructure
 - [x] Provide means for creating and installing interface dependent 'grace' LSAs
 - [x] Flood 'grace' LSAs to OSPF neighbors
-- [ ] Provide means for parsing 'grace' LSAs
+- [ ] Provide means for parsing 'grace' LSAs (for the neighbors)
+- [ ] Store 'grace interval' timer information in `zebra` using `zebra`'s GR capabilities
