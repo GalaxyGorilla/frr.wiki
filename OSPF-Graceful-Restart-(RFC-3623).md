@@ -27,3 +27,5 @@ Those compromises allow us to easily come up with tests and to integrate those i
 ## Implementation outline
 
 ### Pre-restart phase
+
+[x] Provide means for configuring OSPF GR on router level (enable GR, trigger GR)
