@@ -49,3 +49,11 @@ Those compromises allow us to easily come up with tests and to integrate those i
 - [ ] Recover OSPF adjacencies from neighbor LSAs (and exit GR)
 - [ ] Consistency check for received LSAs (and optionally leave GR)
 - [ ] Various GR exit actions (flush 'grace' LSAs, originate certain LSAs etc, see 2.3 in RFC 3623)
+
+### Helper mode (neighbor node)
+
+- [ ] Provide means for CLI configuration (enable/disable helper mode)
+- [ ] Enter GR helper mode when 'grace' LSA is received (this involves a series of checks, see 3.1 in RFC 3623)
+- [ ] Exit GR helper mode (this involves a series of checks, see 3.2 in RFC 3623)
+- [ ] Recover designated router election on GR exit
+- [ ] Originate certain LSAs on GR exit (see end of 3.2 in RFC 3623)
