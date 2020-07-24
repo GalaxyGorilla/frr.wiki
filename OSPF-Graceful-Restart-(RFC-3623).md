@@ -24,4 +24,6 @@ For the sake of having a somewhat testable and working solution in place for FRR
 
 Those compromises allow us to easily come up with tests and to integrate those into the CI such that the OSPF GR logic can be sufficiently tested without caring too much about operational issues. Later on there is little overhead in removing those compromises for a potentially more mature solution.
 
-### Implementation outline
+## Implementation outline
+
+### Pre-restart phase
