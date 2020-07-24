@@ -54,6 +54,7 @@ Those compromises allow us to easily come up with tests and to integrate those i
 
 - [ ] Provide means for CLI configuration (enable/disable helper mode)
 - [ ] Enter GR helper mode when 'grace' LSA is received (this involves a series of checks, see 3.1 in RFC 3623)
+- [ ] Continue to advertise LSAs as if the restarting router remained in continuous OSPF operation
 - [ ] Exit GR helper mode (this involves a series of checks, see 3.2 in RFC 3623)
 - [ ] Recover designated router election on GR exit
 - [ ] Originate certain LSAs on GR exit (see end of 3.2 in RFC 3623)
