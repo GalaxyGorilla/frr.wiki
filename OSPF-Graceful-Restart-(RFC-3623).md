@@ -43,7 +43,7 @@ Those compromises allow us to easily come up with tests and to integrate those i
 
 ### Post-restart (restarting node)
 
-- [ ] Provide means to restore the 'grace interval' timer information from `zebra`
+- [ ] Provide means to restore the 'grace interval' timer information from `zebra` and enter 'GR mode'
 - [ ] Don't originate LSAs of type 1-5,7
 - [ ] Don't modify or flush received self-originated LSAs
 - [ ] Don't install any routes into the RIB
