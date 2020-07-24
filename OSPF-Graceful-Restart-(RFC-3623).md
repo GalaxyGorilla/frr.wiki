@@ -6,8 +6,10 @@ Note that OSPF GR is somewhat different from BGP GR when it comes to announcing 
 
 ### Proposed mode of operation for gracefully restarting FRR
 
+The following process resembles BGP GR as implemented in FRR.
+
 1. Trigger OSPF GR through CLI/NB (this floods the 'grace' LSAs and stales the RIB)
 2. Kill the `ospfd` daemon (literally `pkill ospfd`, no CLI/NB interaction)
 3. Start the `ospfd` daemon again
 
-This process resembles BGP GR as implemented in FRR.
+Since OSPF GR stores state in non-volatile memory it is important that this state is shared in HA scenarios. Also there is a dependency to failure detection technologies like the BFD protocol which needs to be considered.
