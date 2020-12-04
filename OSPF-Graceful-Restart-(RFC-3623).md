@@ -38,8 +38,8 @@ Those compromises allow us to easily come up with tests and to integrate those i
 - [x] Provide means for creating and installing interface dependent 'grace' LSAs
 - [x] Flood 'grace' LSAs to OSPF neighbors
 - [x] Provide means for parsing 'grace' LSAs (for the neighbors, might be done as part of the helper stuff)
-- [ ] Store 'grace interval' timer information in `zebra` using `zebra`'s GR capabilities
-- [ ] Optional: Store cryptographic sequence numbers in zebra (this needs a bit more research)
+- [x] Store 'grace interval' timer information in `zebra` using `zebra`'s GR capabilities
+- [ ] Optional: Store cryptographic sequence numbers in zebra (this needs a bit more research, probably won't be done)
 
 ### Post-restart (restarting node)
 
