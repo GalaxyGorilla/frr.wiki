@@ -61,3 +61,7 @@ Those compromises allow us to easily come up with tests and to integrate those i
 - [x] Exit GR helper mode (this involves a series of checks, see 3.2 in RFC 3623)
 - [x] Recover designated router election on GR exit
 - [x] Originate certain LSAs on GR exit (see end of 3.2 in RFC 3623)
+
+Additional Notes:
+
+It is not clear yet how to store the transient information (grace time) properly. This must also be compliant with the way FRR is restarted s a whole, e.g. also zebra is involved in such a restart.
